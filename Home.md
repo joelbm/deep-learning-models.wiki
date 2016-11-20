@@ -1,3 +1,4 @@
+Just adding some functions to explore "What If Quantized Analysis" to fchollet's deep-learning-models.
 
 Running vgg16.py as an example shows:
   1) Memory used for weight storage can be reduced ~ 20 times by quantization without severely affecting performance, this implies that:
